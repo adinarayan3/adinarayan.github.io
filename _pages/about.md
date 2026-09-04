@@ -29,7 +29,7 @@ latest_posts:
 
 `Hi there!` I'm a neuroscientist at Yale University broadly interested in computational cognitive neuroscience with a focus on understanding how human sensory and attentional systems support memory. 
 
-I'm a PhD student in Dr. Lila Davachi's [CORE Lab](https://davachilab.psychology.columbia.edu/), and we are interested in how our everyday experience becomes transormed into memory. I grew up in Bangalore, India and recently graduated from New York University where I worked with [Dr. Jonathan Winawer](https://wp.nyu.edu/winawerlab/) and [Robert Woodry](https://rwoodry.github.io/) to understand how neural activity during memory is generated in sensory cortex. 
+I'm a PhD student in Dr. Lila Davachi's [CORE Lab](https://davachilab.psychology.columbia.edu/), and we are interested in how our everyday experiences transform and consolidate into memory, and are later retrieved in the human brain. I grew up in Bangalore, India and recently graduated from New York University where I worked with [Dr. Jonathan Winawer](https://wp.nyu.edu/winawerlab/) and [Robert Woodry](https://rwoodry.github.io/) to understand how neural activity during memory is generated in sensory cortex. 
 
 When I'm not at my day job, I love playing tennis, long strolls listening to The Strokes, Noah Kahan, Fleetwood Mac, Maisie Peters, and thebandfriday, among many (my Spotify wrapped is a scramble), and cards with friends, or really anything with them.
 
